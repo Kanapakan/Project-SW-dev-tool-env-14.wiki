@@ -85,7 +85,27 @@
   <img src="https://user-images.githubusercontent.com/56313629/148978175-3a714d9d-3ded-4294-a4d8-a0cf5dc23d54.png" alt="" width="312" />
 </p>
 
+
 > Trello เป็นเครื่องมือการจัดการงานด้วยภาพที่ส่งเสริมให้ทีมระดมความคิด, วางแผน, จัดการ ได้ในรูปแบบการทำงานร่วมกันที่มีประสิทธิภาพและมีระเบียบ
+
+**Features**
+1. `Quick Overviews` เหมาะสำหรับโปรเจคที่มีขนาดเล็ก ซึ่งหมายถึงจะทำให้ใช้งานได้อย่างรวจเร็ว
+2. `Drag and Drop` สามารถลาก Task ที่สร้างไปยัง list อื่นได้
+3. `Easy Upload` สามารถอัพโหลด รูปภาพหรือไฟล์ ไปยังเว็บไซต์ได้ง่าย
+   - Local Devices
+   - Dropbox
+   - Google Drive
+4. `Automated Email Notifications` มี Feature ที่ใช้ในการส่ง Notification ไปยัง ผู้ใช้งานที่อยู่ใน โปรเจ็คต์ได้
+5. `Activity Logs` เก็บ log การแก้ไข ต่างๆหรือการสร้าง Task
+
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/27803084/148990909-bdcab81b-fcb1-4eaa-b049-a2f2e70d8ca2.png" />
+</p>
+
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/27803084/148990917-18c1bbc9-e411-4030-a074-e0c64ed00834.png" />
+</p>
+
 
 * ข้อดี
     * สามารถกำหนดเดดไลน์ให้แต่ละงานได้
