@@ -54,6 +54,15 @@
    - Project review
 4. `SpreadSheets & Databases` สำหรับเก็บข้อมูล หรือ Workflow ของการทำงาน (คล้ายกับ Google Sheets, Airtable)
 
+* ตัวอย่างการใช้งาน **Notion**
+    * การเขียน Document, การใช้งานร่วมกับแพล็ตฟอร์มอื่น ๆ, การ Manage Tasks, Kanban board
+
+<p align="center">
+<img width="1024" alt="Notion1" src="https://user-images.githubusercontent.com/56394181/148985998-dc406ce9-ebd4-4915-bc18-98970bf95949.png">
+<img width="1024" alt="Notion2" src="https://user-images.githubusercontent.com/56394181/148985987-e3f02e96-67cf-46b6-a0fa-461ca50e800d.png">
+<img width="1024" alt="Notion3" src="https://user-images.githubusercontent.com/56394181/148987436-ff20205e-56d0-4ca7-9c3f-d1fcaec59f5e.png">
+</p>
+
 * ข้อดี
     * มีความสามารถหลากหลาย รวมทุกอย่างไว้ที่ Notion ที่เดียว (All in One) เช่น ทำได้ทั้ง Document, To do lists, Manage Tasks และอีกมากมาย
     * มี template หลากหลายให้เลือกใช้หรือใช้เป็นตัวอย่างสำหรับงานของตัวเองได้
@@ -66,7 +75,7 @@
         * ไม่สามารถ invite คนอื่นเข้า workspace ได้ จึงจัดการเรื่อง Team ยาก
         * สามารถเชิญ Guest เข้ามา edit/comment/view ได้ด้วย link แต่จำกัดจำนวน Guest ไว้แค่ 5 คน
         * แนบไฟล์ใหญ่ได้ไม่เกิน 5 MB ต่อไฟล์
-        * (ความคิดเห็นส่วนตัว) เวอร์ชั่นฟรีเหมาะจะเป็น Personal Blog มากกว่าใช้งานเป็น Team แต่ก็ใช้ได้ใน Team ที่ขนาดไม่ใหญ่มาก 
+        * _(ความคิดเห็นส่วนตัว)_ เวอร์ชั่นฟรีเหมาะจะเป็น Personal Blog มากกว่าใช้งานเป็น Team แต่ก็ใช้ได้ใน Team ที่ขนาดไม่ใหญ่มาก 
 
 ---
 
