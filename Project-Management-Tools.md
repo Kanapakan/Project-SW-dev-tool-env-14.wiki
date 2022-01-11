@@ -99,13 +99,9 @@
 5. `Activity Logs` เก็บ log การแก้ไข ต่างๆหรือการสร้าง Task
 
 <p align="center">
-  <img src="https://user-images.githubusercontent.com/27803084/148990909-bdcab81b-fcb1-4eaa-b049-a2f2e70d8ca2.png" />
+  <img width="1024" alt="" src="https://user-images.githubusercontent.com/27803084/148990909-bdcab81b-fcb1-4eaa-b049-a2f2e70d8ca2.png" />
+  <img width="1024" alt="" src="https://user-images.githubusercontent.com/27803084/148990917-18c1bbc9-e411-4030-a074-e0c64ed00834.png" />
 </p>
-
-<p align="center">
-  <img src="https://user-images.githubusercontent.com/27803084/148990917-18c1bbc9-e411-4030-a074-e0c64ed00834.png" />
-</p>
-
 
 * ข้อดี
     * สามารถกำหนดเดดไลน์ให้แต่ละงานได้
