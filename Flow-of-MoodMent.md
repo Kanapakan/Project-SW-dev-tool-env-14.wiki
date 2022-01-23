@@ -7,7 +7,7 @@
 - ผู้ใช้สามารถ filter รูปแบบการให้บริการ (online/onsite)
   - [Flow Filter Service Center](https://github.com/pspapleng/Project-SW-dev-tool-env-14/wiki/Flow-Filter-Service-Center)
 - ผู้ใช้สามารถกด favorite และดูสถานที่ให้บริการด้านสุขภาพจิตที่ favorite ได้
-  - [Flow Add/Delete Favorite Service Center](https://github.com/pspapleng/Project-SW-dev-tool-env-14/wiki/Flow-Add-Delete-Favorite-Service-Center)
+  - [Flow Add/Delete Favorite Service Center](https://github.com/pspapleng/Project-SW-dev-tool-env-14/wiki/Flow-Add-or-Delete-Favorite-Service-Center)
   - [Flow View Favorite Service Center](https://github.com/pspapleng/Project-SW-dev-tool-env-14/wiki/Flow-View-Favorite-Service-Center)
 - ผู้ใช้สามารถเขียนรีวิว/แก้ไข/ลบรีวิว เกี่ยวกับสถานที่ให้บริการด้านสุขภาพจิตได้
   - [Flow Add Review](https://github.com/pspapleng/Project-SW-dev-tool-env-14/wiki/Flow-Add-Review)
