@@ -15,6 +15,7 @@
   - [Flow Delete Review](https://github.com/pspapleng/Project-SW-dev-tool-env-14/wiki/Flow-Delete-Review)
   - [Flow Do Assessment](https://github.com/pspapleng/Project-SW-dev-tool-env-14/wiki/Flow-Do-Assessment)
   - [Flow Add Memory to Happy Box](https://github.com/pspapleng/Project-SW-dev-tool-env-14/wiki/Flow-Add-Memory-to-Happy-Box)
+- [Task 3](https://github.com/pspapleng/Project-SW-dev-tool-env-14/wiki/Commit-message-&-Branch-Strategy-&-Process) Commit message & Branch Strategy & Process
 
 ## Contents
 
