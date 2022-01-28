@@ -15,10 +15,6 @@
 
 [[View more Delete Review Acceptance Tests|https://docs.google.com/spreadsheets/d/1PMoVWXaHRhBBFKYbXrKl7MW9fPBBD154T3PDP0MTc5E/edit#gid=271924824]]
 
-<img src="https://user-images.githubusercontent.com/56312650/150671763-b1bc5668-6404-49d8-b17b-5fd2c07763f0.PNG" alt=""  />
-
-
-
 ***
 
 <a href="#top">Back to top</a>
