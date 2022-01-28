@@ -13,7 +13,7 @@
 
 ## Acceptance Tests
 
-[[View More Service Center Acceptance Tests | https://docs.google.com/spreadsheets/d/1PMoVWXaHRhBBFKYbXrKl7MW9fPBBD154T3PDP0MTc5E/edit?usp=sharing]]
+[[View More Service Center Acceptance Tests | https://docs.google.com/spreadsheets/d/1PMoVWXaHRhBBFKYbXrKl7MW9fPBBD154T3PDP0MTc5E/edit#gid=456073568]]
 
 <img width="1112" alt="Screen Shot 2565-01-23 at 21 50 50" src="https://user-images.githubusercontent.com/27803084/150684523-25112385-58f0-4670-939f-e2daba7b5354.png">
 
