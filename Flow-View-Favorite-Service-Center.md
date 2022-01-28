@@ -23,7 +23,5 @@
 
 [[View more Favorite Service Center Acceptance Tests|https://docs.google.com/spreadsheets/d/1PMoVWXaHRhBBFKYbXrKl7MW9fPBBD154T3PDP0MTc5E/edit#gid=1513319580]]
 
-<img src="https://user-images.githubusercontent.com/56270434/150682950-397308ac-3917-4d8e-a5a6-b4493db20e8f.jpg" alt=""  />
-
 ***
 <a href="#top">Back to top</a>
