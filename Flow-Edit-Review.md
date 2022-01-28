@@ -15,10 +15,6 @@
 
 [[View more Edit Review Acceptance Tests|https://docs.google.com/spreadsheets/d/1PMoVWXaHRhBBFKYbXrKl7MW9fPBBD154T3PDP0MTc5E/edit#gid=271924824]]
 
-<img src="https://user-images.githubusercontent.com/56312673/150671334-e8d5863f-5cab-465b-8ffc-e7227bbcdcc5.PNG" alt=""  />
-
-
-
 ***
 
 <a href="#top">Back to top</a>
