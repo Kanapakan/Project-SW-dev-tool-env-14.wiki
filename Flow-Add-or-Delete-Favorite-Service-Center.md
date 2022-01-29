@@ -15,7 +15,13 @@
 
 [[View more Add or Delete Favorite Service Center Acceptance Tests|https://docs.google.com/spreadsheets/d/1PMoVWXaHRhBBFKYbXrKl7MW9fPBBD154T3PDP0MTc5E/edit#gid=1513319580]]
 
-<img src="https://user-images.githubusercontent.com/56270434/150673186-bc09e729-a935-4447-ada4-2fa5e090804e.jpg" alt=""  />
+## Technical
+
+### Frontend
+
+### Backend
+
+### Database
 
 
 ***
