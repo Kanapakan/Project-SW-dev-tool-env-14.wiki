@@ -15,6 +15,14 @@
 
 [[View more Edit Review Acceptance Tests|https://docs.google.com/spreadsheets/d/1PMoVWXaHRhBBFKYbXrKl7MW9fPBBD154T3PDP0MTc5E/edit#gid=271924824]]
 
+## Technical
+
+### Frontend
+
+### Backend
+
+### Database
+
 ***
 
 <a href="#top">Back to top</a>
