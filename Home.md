@@ -19,7 +19,8 @@
 - [Project Requirements](https://github.com/pspapleng/Project-SW-dev-tool-env-14/wiki/Project-Requirements)
 - [Flow of MoodMent](https://github.com/pspapleng/Project-SW-dev-tool-env-14/wiki/Flow-of-MoodMent)
 - [Commit Message & Branch Strategy & GitHub Working Process](https://github.com/pspapleng/Project-SW-dev-tool-env-14/wiki/Commit-message-&-Branch-Strategy-&-GitHub-Working-Process)
-
+- [API document](https://github.com/pspapleng/Project-SW-dev-tool-env-14/wiki/API-document)
+- [DB document](https://github.com/pspapleng/Project-SW-dev-tool-env-14/wiki/DB-document)
 
 ## Members
 
