@@ -8,6 +8,69 @@
 4. Click ปุ่มที่อยู่มุมขวาบน แล้วเลือก delete
 5. Click Delete 
 
+## UI Flow
+<img width="1112" alt="Screen Shot 2565-01-23 at 21 58 38"  src="https://user-images.githubusercontent.com/56270434/151568940-e69fe300-a147-41ee-8784-ee267a654d6c.jpg" >
+
+## Acceptance Tests
+
+[[View more Delete Review Acceptance Tests|https://docs.google.com/spreadsheets/d/1PMoVWXaHRhBBFKYbXrKl7MW9fPBBD154T3PDP0MTc5E/edit#gid=271924824]]
+
+## Technical
+
+### Frontend
+<p align="center">
+<img width="600" src="https://user-images.githubusercontent.com/27803084/151696209-24d652a2-56f6-4429-be94-adb6ad858195.svg">
+</p>
+
+<p align="center">
+<img width="1200" src="https://user-images.githubusercontent.com/27803084/151696324-81182d28-05a3-4bdc-b8ff-6e969701a0d6.png">
+</p>
+
+- [Ui For Frontend](https://miro.com/app/board/uXjVOR9ysJU=/?invite_link_id=842101248696)
+
+1. Design 
+2. เขียนโค้ดโดยใช้ React โดยเริ่มจากการสร้าง Component ที่จำเป็นและวาง Route ของแต่ละหน้า จากนั้นจึง Implement แต่ละหน้าตาม User Flow
+3. Test ใช้ Acceptance Test ในการตรวจสอบการทำงานของ Website ว่าตรงกับ Business Logic ของโปรเจคหรือไม่
+4. Deploy โดยใช้ Docker ในการ Deploy
+
+### Backend
+
+1. Design API
+
+   * Main Page
+     * [getProfile](https://github.com/pspapleng/Project-SW-dev-tool-env-14/wiki/API-document#getprofile)
+   * Service Center Page
+     * [getAllServiceCenter](https://github.com/pspapleng/Project-SW-dev-tool-env-14/wiki/API-document#getAllServiceCenter)
+     * [getFavoriteByUserId](https://github.com/pspapleng/Project-SW-dev-tool-env-14/wiki/API-document#getFavoriteByUserId)
+   * Detail Service Center Page
+     * [getServiceCenterById](https://github.com/pspapleng/Project-SW-dev-tool-env-14/wiki/API-document#getServiceCenterById)
+     * [getReviewByServiceCenterId](https://github.com/pspapleng/Project-SW-dev-tool-env-14/wiki/API-document#getReviewByServiceCenterId)
+     * [deleteReviewById](https://github.com/pspapleng/Project-SW-dev-tool-env-14/wiki/API-document#deleteReviewById)
+   * All Page
+     * [getImageById](https://github.com/pspapleng/Project-SW-dev-tool-env-14/wiki/API-document#getImageById)
+
+2. เขียนโค้ดโดยใช้ NestJS
+3. Test API ด้วย Postman
+4. Deploy โดยใช้ Docker ในการ Deploy
+
+### Database
+
+<p align="center">
+
+<img width="750" src="https://user-images.githubusercontent.com/56394181/151676196-09323159-d5af-45e0-b3cf-f2915d5c943a.png" >
+
+</p>
+
+- [MoodMent DBdiagram](https://dbdiagram.io/d/61f3afe285022f4ee5071a24)
+
+Flow นี้มีการใช้ข้อมูลจากตาราง ดังนี้
+
+* [USER Table](https://github.com/pspapleng/Project-SW-dev-tool-env-14/wiki/DB-document#USER)
+* [SERVICE_CENTER Table](https://github.com/pspapleng/Project-SW-dev-tool-env-14/wiki/DB-document#SERVICE_CENTER)
+* [REVIEW Table](https://github.com/pspapleng/Project-SW-dev-tool-env-14/wiki/DB-document#review)
+* [FAVORITE Table](https://github.com/pspapleng/Project-SW-dev-tool-env-14/wiki/DB-document#favorite)
+* [IMAGE Table](https://github.com/pspapleng/Project-SW-dev-tool-env-14/wiki/DB-document#happy_box)
+
 
 ***
 
