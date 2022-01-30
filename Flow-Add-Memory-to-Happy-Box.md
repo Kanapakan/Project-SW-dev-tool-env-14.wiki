@@ -40,10 +40,13 @@
 
    * Main Page
      * [getProfile](https://github.com/pspapleng/Project-SW-dev-tool-env-14/wiki/API-document#getprofile)
+     * [getImageById](https://github.com/pspapleng/Project-SW-dev-tool-env-14/wiki/API-document#getImageById)
    * Profile Page
      * [getProfile](https://github.com/pspapleng/Project-SW-dev-tool-env-14/wiki/API-document#getprofile)
      * [getHappyBox](https://github.com/pspapleng/Project-SW-dev-tool-env-14/wiki/API-document#getHappyBox)
      * [createHappyBox](https://github.com/pspapleng/Project-SW-dev-tool-env-14/wiki/API-document#createHappyBox)
+     * [getImageById](https://github.com/pspapleng/Project-SW-dev-tool-env-14/wiki/API-document#getImageById)
+     * [uploadImage](https://github.com/pspapleng/Project-SW-dev-tool-env-14/wiki/API-document#uploadImage)
 
 2. เขียนโค้ดโดยใช้ NestJS
 3. Test API ด้วย Postman
