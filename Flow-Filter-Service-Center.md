@@ -40,16 +40,29 @@
    * Main Page
      * [getProfile](https://github.com/pspapleng/Project-SW-dev-tool-env-14/wiki/API-document#getprofile)
    * Service Center Page
-     * [getAllServiceCenter](https://github.com/pspapleng/Project-SW-dev-tool-env-14/wiki/API-document#getAllServiceCenter)
-   * All Page
      * [getImageById](https://github.com/pspapleng/Project-SW-dev-tool-env-14/wiki/API-document#getImageById)
- 
+   * All Page
+     * [getAllServiceCenter](https://github.com/pspapleng/Project-SW-dev-tool-env-14/wiki/API-document#getAllServiceCenter)
 2. เขียนโค้ดโดยใช้ NestJS
 3. Test API ด้วย Postman
 4. Deploy โดยใช้ Docker ในการ Deploy
 
 ### Database
 
-***
+<p align="center">
 
+<img width="750" src="https://user-images.githubusercontent.com/56394181/151676196-09323159-d5af-45e0-b3cf-f2915d5c943a.png" >
+
+</p>
+
+- [MoodMent DBdiagram](https://dbdiagram.io/d/61f3afe285022f4ee5071a24)
+
+Flow นี้มีการใช้ข้อมูลจากตาราง ดังนี้
+
+* [USER Table](https://github.com/pspapleng/Project-SW-dev-tool-env-14/wiki/DB-document#USER)
+* [SERVICE_CENTER Table](https://github.com/pspapleng/Project-SW-dev-tool-env-14/wiki/DB-document#SERVICE_CENTER)
+* [IMAGE Table](https://github.com/pspapleng/Project-SW-dev-tool-env-14/wiki/DB-document#happy_box) 
+
+
+***
 <a href="#top">Back to top</a>
