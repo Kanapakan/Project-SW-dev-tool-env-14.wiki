@@ -45,7 +45,8 @@
      * [getServiceCenterById](https://github.com/pspapleng/Project-SW-dev-tool-env-14/wiki/API-document#getServiceCenterById)
      * [getReviewByServiceCenterId](https://github.com/pspapleng/Project-SW-dev-tool-env-14/wiki/API-document#getReviewByServiceCenterId)
      * [createFavorite](https://github.com/pspapleng/Project-SW-dev-tool-env-14/wiki/API-document#createFavorite)
-
+   * All Page
+     * [getImageById](https://github.com/pspapleng/Project-SW-dev-tool-env-14/wiki/API-document#getImageById)
 2. เขียนโค้ดโดยใช้ NestJS
 3. Test API ด้วย Postman
 4. Deploy โดยใช้ Docker ในการ Deploy
