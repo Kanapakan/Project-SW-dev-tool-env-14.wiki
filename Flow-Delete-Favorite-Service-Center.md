@@ -12,5 +12,30 @@
 ## Acceptance Tests
 [[View more Add or Delete Favorite Service Center Acceptance Tests|https://docs.google.com/spreadsheets/d/1PMoVWXaHRhBBFKYbXrKl7MW9fPBBD154T3PDP0MTc5E/edit#gid=1513319580]]
 
+## Technical
+
+### Frontend
+
+### Backend
+
+1. Design API
+
+   * Main Page
+     * [getProfile](https://github.com/pspapleng/Project-SW-dev-tool-env-14/wiki/API-document#getprofile)
+   * Service Center Page
+     * [getAllServiceCenter](https://github.com/pspapleng/Project-SW-dev-tool-env-14/wiki/API-document#getAllServiceCenter)
+     * [getFavoriteByUserId](https://github.com/pspapleng/Project-SW-dev-tool-env-14/wiki/API-document#getFavoriteByUserId)
+     * [deleteFavoriteById](https://github.com/pspapleng/Project-SW-dev-tool-env-14/wiki/API-document#deleteFavoriteById)
+   * Detail Service Center Page
+     * [getServiceCenterById](https://github.com/pspapleng/Project-SW-dev-tool-env-14/wiki/API-document#getServiceCenterById)
+     * [getReviewByServiceCenterId](https://github.com/pspapleng/Project-SW-dev-tool-env-14/wiki/API-document#getReviewByServiceCenterId)
+     * [deleteFavoriteById](https://github.com/pspapleng/Project-SW-dev-tool-env-14/wiki/API-document#deleteFavoriteById)
+
+2. เขียนโค้ดโดยใช้ NestJS
+3. Test API ด้วย Postman
+4. Deploy โดยใช้ Docker ในการ Deploy
+
+### Database
+
 ***
 <a href="#top">Back to top</a>
