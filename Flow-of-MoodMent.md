@@ -8,8 +8,8 @@
   - [Flow Filter Service Center](https://github.com/pspapleng/Project-SW-dev-tool-env-14/wiki/Flow-Filter-Service-Center)
 - ผู้ใช้สามารถกด favorite และดูสถานที่ให้บริการด้านสุขภาพจิตที่ favorite ได้
   - [Flow Add Favorite Service Center](https://github.com/pspapleng/Project-SW-dev-tool-env-14/wiki/Flow-Add-Favorite-Service-Center)
-  - [Flow View Favorite Service Center](https://github.com/pspapleng/Project-SW-dev-tool-env-14/wiki/Flow-View-Favorite-Service-Center)
   - [Flow Delete Favorite Service Center](https://github.com/pspapleng/Project-SW-dev-tool-env-14/wiki/Flow-Delete-Favorite-Service-Center)
+  - [Flow View Favorite Service Center](https://github.com/pspapleng/Project-SW-dev-tool-env-14/wiki/Flow-View-Favorite-Service-Center)
 - ผู้ใช้สามารถเขียนรีวิว/แก้ไข/ลบรีวิว เกี่ยวกับสถานที่ให้บริการด้านสุขภาพจิตได้
   - [Flow Add Review](https://github.com/pspapleng/Project-SW-dev-tool-env-14/wiki/Flow-Add-Review)
   - [Flow Edit Review](https://github.com/pspapleng/Project-SW-dev-tool-env-14/wiki/Flow-Edit-Review)
@@ -18,8 +18,6 @@
   - [Flow Do Assessment](https://github.com/pspapleng/Project-SW-dev-tool-env-14/wiki/Flow-Do-Assessment)
 - มี happy-box สำหรับเก็บรูป/ความทรงจำที่มีความหมายของผู้ใช้
   - [Flow Add Memory to Happy Box](https://github.com/pspapleng/Project-SW-dev-tool-env-14/wiki/Flow-Add-Memory-to-Happy-Box)
-
-## Technical
 
 ## For More Information We Highly Recommend You To Visit
 - [Project Management Tool](https://ourweus.atlassian.net/jira/software/projects/MM/boards/1) in Jira
