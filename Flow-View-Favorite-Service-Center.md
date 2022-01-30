@@ -29,6 +29,21 @@
 
 ### Backend
 
+1. Design API
+
+   * Main Page
+     * [getProfile](https://github.com/pspapleng/Project-SW-dev-tool-env-14/wiki/API-document#getprofile)
+   * Service Center Page
+     * [getAllServiceCenter](https://github.com/pspapleng/Project-SW-dev-tool-env-14/wiki/API-document#getAllServiceCenter)
+     * [getFavoriteByUserId](https://github.com/pspapleng/Project-SW-dev-tool-env-14/wiki/API-document#getFavoriteByUserId)
+   * Profile Page
+     * [getProfile](https://github.com/pspapleng/Project-SW-dev-tool-env-14/wiki/API-document#getprofile)
+     * [getFavoriteByUserId](https://github.com/pspapleng/Project-SW-dev-tool-env-14/wiki/API-document#getFavoriteByUserId)
+
+2. เขียนโค้ดโดยใช้ NestJS
+3. Test API ด้วย Postman
+4. Deploy โดยใช้ Docker ในการ Deploy
+
 ### Database
 
 ***
