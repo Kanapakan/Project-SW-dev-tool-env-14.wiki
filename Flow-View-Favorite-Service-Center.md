@@ -53,6 +53,8 @@
    * Profile Page
      * [getProfile](https://github.com/pspapleng/Project-SW-dev-tool-env-14/wiki/API-document#getprofile)
      * [getFavoriteByUserId](https://github.com/pspapleng/Project-SW-dev-tool-env-14/wiki/API-document#getFavoriteByUserId)
+   * All Page
+     * [getImageById](https://github.com/pspapleng/Project-SW-dev-tool-env-14/wiki/API-document#getImageById)
 
 2. เขียนโค้ดโดยใช้ NestJS
 3. Test API ด้วย Postman
