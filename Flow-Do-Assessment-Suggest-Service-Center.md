@@ -42,7 +42,7 @@
    * Main Page
      * [getProfile](https://github.com/pspapleng/Project-SW-dev-tool-env-14/wiki/API-document#getprofile)
    * Result Page
-     * getServiceCenterByLocation
+     * [getServiceCenterByLocation](https://github.com/pspapleng/Project-SW-dev-tool-env-14/wiki/API-document#getServiceCenterByLocation)
    * Service Center Info Page
      * [getServiceCenterById](https://github.com/pspapleng/Project-SW-dev-tool-env-14/wiki/API-document#getServiceCenterById)
      * [getReviewByServiceCenterId](https://github.com/pspapleng/Project-SW-dev-tool-env-14/wiki/API-document#getReviewByServiceCenterId)
