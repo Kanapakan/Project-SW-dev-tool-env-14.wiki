@@ -1,5 +1,7 @@
 ## Our Features
 
+- ผู้ใช้สามารถทำแบบประเมินคัดกรองภาวะซึมเศร้า เพื่อดูสถานที่ให้บริการด้านสุขภาพจิตที่แนะนำ
+  - [Flow Do Assessment Suggest Service Center](https://github.com/pspapleng/Project-SW-dev-tool-env-14/wiki/Flow-Do-Assessment-Suggest-Service-Center)
 - ผู้ใช้สามารถดูข้อมูลเกี่ยวกับสถานที่ให้บริการด้านสุขภาพจิตในไทย
   - [Flow View Service Center](https://github.com/pspapleng/Project-SW-dev-tool-env-14/wiki/Flow-View-Service-Center)
 - ผู้ใช้สามารถค้นหาสถานที่ให้บริการด้านสุขภาพจิตจากชื่อหรือจังหวัด
