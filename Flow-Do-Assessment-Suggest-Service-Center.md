@@ -16,7 +16,7 @@
 
 ## Acceptance Tests
 
-[[View more Assessment Acceptance Tests | https://docs.google.com/spreadsheets/d/1PMoVWXaHRhBBFKYbXrKl7MW9fPBBD154T3PDP0MTc5E/edit#gid=1839772736]]
+[[View more Do Assessment Suggest Service Center Acceptance Tests | https://docs.google.com/spreadsheets/d/1PMoVWXaHRhBBFKYbXrKl7MW9fPBBD154T3PDP0MTc5E/edit#gid=1755764974]]
 
 ## Technical
 
