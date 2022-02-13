@@ -9,8 +9,9 @@
   * [Target Server](https://github.com/pspapleng/Project-SW-dev-tool-env-14/wiki/Flow-Do-Assessment-Suggest-Service-Center#deployment-on-target-server)
 
 ### Demo and Review
-  * [Demo Video]()
+  * [Demo Video](https://www.youtube.com/watch?v=Xu_7dodrbgU)
   * [Acceptance Test](https://docs.google.com/spreadsheets/d/1PMoVWXaHRhBBFKYbXrKl7MW9fPBBD154T3PDP0MTc5E/edit#gid=1755764974) in Google Sheet
+  * [Review]()
 
 ### Coding With Team
   * [Commit Message](https://github.com/pspapleng/Project-SW-dev-tool-env-14/wiki/Commit-Message)
