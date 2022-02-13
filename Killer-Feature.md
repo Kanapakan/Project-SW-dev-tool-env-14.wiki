@@ -6,3 +6,12 @@
 
 ### Deployment on Target Server
   * [MoodMent Website](https://github.com/pspapleng/Project-SW-dev-tool-env-14)
+* [Target Server](https://github.com/pspapleng/Project-SW-dev-tool-env-14/wiki/Flow-Do-Assessment-Suggest-Service-Center#deployment-on-target-server)
+
+### Demo and Review
+  * [Demo Video]()
+  * [Acceptance Test](https://docs.google.com/spreadsheets/d/1PMoVWXaHRhBBFKYbXrKl7MW9fPBBD154T3PDP0MTc5E/edit#gid=1755764974) in Google Sheet
+
+### Coding With Team
+  * [Commit Message](https://github.com/pspapleng/Project-SW-dev-tool-env-14/wiki/Commit-Message)
+  * [Branch Strategy](https://github.com/pspapleng/Project-SW-dev-tool-env-14/wiki/Branch-Strategy-&-GitHub-Working-Process#github-working-process)
