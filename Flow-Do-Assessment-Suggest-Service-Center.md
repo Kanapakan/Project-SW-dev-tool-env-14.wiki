@@ -68,7 +68,7 @@ Flow นี้มีการใช้ข้อมูลจากตาราง
 - [FAVORITE Table](https://github.com/pspapleng/Project-SW-dev-tool-env-14/wiki/DB-document#favorite)
 
 ## Deployment on Target Server
-- Deploy on DigitalOcean
+- [Deploy on DigitalOcean](https://www.digitalocean.com/)
 - [Visit MoodMent Here!](https://moodment.ourweus.space/)
 ---
 
