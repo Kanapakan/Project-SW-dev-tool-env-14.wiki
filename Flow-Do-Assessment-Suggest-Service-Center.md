@@ -75,6 +75,14 @@ Flow นี้มีการใช้ข้อมูลจากตาราง
 4. สร้าง docker-compose สำหรับรัน front-end และ back-end
 > GitHub Action จะรันก็ต่อเมื่อมีการ create releases
 - [Visit MoodMent Here!](https://moodment.ourweus.space/)
+
+## Review
+* Navbar ยังแสดงผลได้ไม่ถูกต้อง ในส่วนที่เป็นเส้นใต้ชื่อหน้า
+* Result Modal มีขนาดที่ไม่พอดีสำหรับขนาดหน้าจอบางเครื่อง
+* กรณีที่อินเทอร์เน็ตช้า การโหลดแผนที่จะต้องใช้เวลาประมาณหนึ่ง
+* ยังขาดการทำ Skeleton เพื่อรอการ fetch ข้อมูล
+* [Acceptance Test](https://docs.google.com/spreadsheets/d/1PMoVWXaHRhBBFKYbXrKl7MW9fPBBD154T3PDP0MTc5E/edit#gid=1755764974) in Google Sheet
+
 ---
 
 <a href="#top">Back to top</a>
