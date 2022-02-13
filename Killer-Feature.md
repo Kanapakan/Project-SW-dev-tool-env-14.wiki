@@ -15,4 +15,4 @@
 ### Coding With Team
   * [Commit Message](https://github.com/pspapleng/Project-SW-dev-tool-env-14/wiki/Commit-Message)
   * [Branch Strategy](https://github.com/pspapleng/Project-SW-dev-tool-env-14/wiki/Branch-Strategy-&-GitHub-Working-Process#github-working-process)
-  * [GitHub Working Process](GitHub Working Process)
+  * [GitHub Working Process](https://github.com/pspapleng/Project-SW-dev-tool-env-14/wiki/Branch-Strategy-&-GitHub-Working-Process#github-working-process)
