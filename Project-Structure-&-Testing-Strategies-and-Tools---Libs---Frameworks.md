@@ -6,12 +6,13 @@
 
 ### Testing Strategies and Tools / Libs / Frameworks
 
-  * [Testing Strategies and Tools](https://github.com/pspapleng/Project-SW-dev-tool-env-14/wiki/Testing-Strategies-and-Tools)
+  * [Testing Strategies](https://github.com/pspapleng/Project-SW-dev-tool-env-14/wiki/Testing-Strategies-and-Tools#testing-strategies)
+  * [Tools](https://github.com/pspapleng/Project-SW-dev-tool-env-14/wiki/Testing-Strategies-and-Tools#tools)
 
 ### Testing Project and Result
 
-  * [Testing Project]()
-  * [Result]()
+  * [Testing Project](https://github.com/pspapleng/Project-SW-dev-tool-env-14/wiki/Testing-Project-and-Result#testing-our-project)
+  * [Result](https://github.com/pspapleng/Project-SW-dev-tool-env-14/wiki/Testing-Project-and-Result#result)
 
 ### Line change and commit
 
