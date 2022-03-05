@@ -2,7 +2,7 @@
 
   * [Front and Back](https://github.com/pspapleng/Project-SW-dev-tool-env-14/wiki/Project-Structure)
   * [Responsibility]()
-  * [Instruction WIKI](https://github.com/pspapleng/Project-SW-dev-tool-env-14#how-to-run-with-docker-compose)
+  * [Instruction How to Run](https://github.com/pspapleng/Project-SW-dev-tool-env-14#how-to-run-with-docker-compose)
 
 ### Testing Strategies and Tools / Libs / Frameworks
 
