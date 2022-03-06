@@ -14,7 +14,7 @@
     - [Testing Strategies](https://github.com/pspapleng/Project-SW-dev-tool-env-14/wiki/Testing-Strategies-and-Tools#testing-strategies)
     - [Tools](https://github.com/pspapleng/Project-SW-dev-tool-env-14/wiki/Testing-Strategies-and-Tools#tools)
     - [Testing Our Project](https://github.com/pspapleng/Project-SW-dev-tool-env-14/wiki/Testing-Project-and-Result#testing-our-project)
-    - [Testing Result](https://github.com/pspapleng/Project-SW-dev-tool-env-14/wiki/Testing-Project-and-Result)
+    - [Testing Result](https://github.com/pspapleng/Project-SW-dev-tool-env-14/wiki/Testing-Project-and-Result#testing-result)
     - [Summary of Line Change and Commit for Wiki and Code](https://github.com/pspapleng/Project-SW-dev-tool-env-14/wiki/Project-Structure-&-Testing-Strategies#line-change-and-commit)
 
 ## Contents
