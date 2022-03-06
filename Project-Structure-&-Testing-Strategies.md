@@ -9,10 +9,15 @@
   * [Testing Strategies](https://github.com/pspapleng/Project-SW-dev-tool-env-14/wiki/Testing-Strategies-and-Tools#testing-strategies)
   * [Tools](https://github.com/pspapleng/Project-SW-dev-tool-env-14/wiki/Testing-Strategies-and-Tools#tools)
 
-### Testing Project and Result
+### Testing Our Project
 
-  * [Testing Project](https://github.com/pspapleng/Project-SW-dev-tool-env-14/wiki/Testing-Project-and-Result#testing-our-project)
-  * [Result](https://github.com/pspapleng/Project-SW-dev-tool-env-14/wiki/Testing-Project-and-Result#result)
+  * [Frontend](https://github.com/pspapleng/Project-SW-dev-tool-env-14/wiki/Testing-Project-and-Result#frontend)
+  * [Backend](https://github.com/pspapleng/Project-SW-dev-tool-env-14/wiki/Testing-Project-and-Result#backend)
+
+### Result
+
+  * [Test Result](https://github.com/pspapleng/Project-SW-dev-tool-env-14/wiki/Testing-Project-and-Result#result)
+  * [Code Coverage](https://github.com/pspapleng/Project-SW-dev-tool-env-14/wiki/Testing-Project-and-Result#code-coverage)
 
 ### Line Change and Commit
 
