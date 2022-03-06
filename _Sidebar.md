@@ -9,7 +9,7 @@
 - [Task 4](https://github.com/pspapleng/Project-SW-dev-tool-env-14/wiki/Killer-Feature) Killer Feature
 - [Task 5](https://github.com/pspapleng/Project-SW-dev-tool-env-14/wiki/Project-Structure-&-Testing-Strategies-and-Tools---Libs---Frameworks) Project Structure & Testing Strategies and Tools Libs Frameworks
     - [Project Structure](https://github.com/pspapleng/Project-SW-dev-tool-env-14/wiki/Project-Structure)
-    - [Responsibility]()
+    - [Responsibility](https://github.com/pspapleng/Project-SW-dev-tool-env-14/wiki/Responsibility-of-Task-5)
     - [Instruction]()
     - [Testing Strategies](https://github.com/pspapleng/Project-SW-dev-tool-env-14/wiki/Testing-Strategies-and-Tools#testing-strategies)
     - [Tools](https://github.com/pspapleng/Project-SW-dev-tool-env-14/wiki/Testing-Strategies-and-Tools#tools)
