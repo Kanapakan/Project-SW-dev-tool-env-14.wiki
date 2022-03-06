@@ -8,8 +8,6 @@ git clone https://github.com/pspapleng/Project-SW-dev-tool-env-14.git fortest
 yarn
 
 cd fortest/front-end
-
-yarn add cypress --dev
 ```
 
 - Unit Testing
