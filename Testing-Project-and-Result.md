@@ -139,15 +139,30 @@ yarn run test:e2e:cov
 <img alt=""  src="https://user-images.githubusercontent.com/56313629/156900882-f38dec91-4cd9-462f-a208-0996397fe408.PNG" width="700">
 </p>
 
-### Backend
+## Backend
 
-* Unit test back-end
+### Unit Testing
+
 <p align="center">
-<img alt=""  src="https://user-images.githubusercontent.com/56312650/156895678-6a6cb0d6-709e-4e3c-b11c-343819801638.PNG" width="700">
+<img alt=""  src="https://user-images.githubusercontent.com/56312650/156895678-6a6cb0d6-709e-4e3c-b11c-343819801638.PNG" >
 </p>
 
-* Component test back-end
+### Integration Testing
+
 <p align="center">
-<img alt=""  src="https://user-images.githubusercontent.com/56312650/156895828-99915f76-c4c9-4a81-9342-8ac74edb540d.PNG" width="700">
+<img alt=""  src="https://user-images.githubusercontent.com/56394181/156900466-29a74ae7-c428-4cb3-b31f-2d681e4391c7.png" >
 </p>
+
+### Component Testing
+
+<p align="center">
+<img alt=""  src="https://user-images.githubusercontent.com/56312650/156895828-99915f76-c4c9-4a81-9342-8ac74edb540d.PNG" >
+</p>
+
+### End-to-End Testing
+
+<p align="center">
+<img alt=""  src="https://user-images.githubusercontent.com/56394181/156900478-2019256d-c7a2-4333-9734-b09a2efc147e.png" >
+</p>
+
 
