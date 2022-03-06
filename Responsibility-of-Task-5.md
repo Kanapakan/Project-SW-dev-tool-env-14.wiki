@@ -24,9 +24,9 @@
         </tr>
         <tr>
             <td>62070039 <br> Chayanin Insook</td>
-            <td>Testing Result</td>
-            <td>Testing Result</td>
-            <td>Write instruction doc <br> Check overall and merge dev to main </td>
+            <td>Testing Result <br> Check overall and merge dev to main</td>
+            <td>Testing Result <br> Check overall and merge dev to main</td>
+            <td>Write instruction doc </td>
         </tr>
         <tr>
             <td>62070040 <br> Chanakan Thudhayanukul</td>
