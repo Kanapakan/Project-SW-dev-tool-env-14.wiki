@@ -13,11 +13,7 @@
 
   * [Frontend](https://github.com/pspapleng/Project-SW-dev-tool-env-14/wiki/Testing-Project-and-Result#frontend)
   * [Backend](https://github.com/pspapleng/Project-SW-dev-tool-env-14/wiki/Testing-Project-and-Result#backend)
-
-### Result
-
-  * [Test Result](https://github.com/pspapleng/Project-SW-dev-tool-env-14/wiki/Testing-Project-and-Result#result)
-  * [Code Coverage](https://github.com/pspapleng/Project-SW-dev-tool-env-14/wiki/Testing-Project-and-Result#code-coverage)
+  * [Test Result](https://github.com/pspapleng/Project-SW-dev-tool-env-14/wiki/Testing-Project-and-Result#testing-result)
 
 ### Line Change and Commit
 
