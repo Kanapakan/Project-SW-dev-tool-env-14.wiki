@@ -20,6 +20,7 @@
     - [Testing Result](https://github.com/pspapleng/Project-SW-dev-tool-env-14/wiki/Testing-Project-and-Result#testing-result)
     - [Summary of Line Change and Commit for Wiki and Code](https://github.com/pspapleng/Project-SW-dev-tool-env-14/wiki/Project-Structure-&-Testing-Strategies#line-change-and-commit)
 - [Task 6](https://github.com/pspapleng/Project-SW-dev-tool-env-14/wiki/Continuous-Integration-and-Continuous-Deployment) Continuous Integration and Continuous Deployment
+    - [Testing Strategies](https://github.com/pspapleng/Project-SW-dev-tool-env-14/wiki/Testing-Strategies-and-Tools#testing-strategies) **มีการแก้ไขเพิ่มเติม**
     - [Design Pipeline for Frontend](https://github.com/pspapleng/Project-SW-dev-tool-env-14/wiki/Design-Pipeline#Frontend)
     - [Design Pipeline for Backend](https://github.com/pspapleng/Project-SW-dev-tool-env-14/wiki/Design-Pipeline#Backend)
     - [Summary of Line Change and Commit for Wiki and Code](https://github.com/pspapleng/Project-SW-dev-tool-env-14/wiki/Continuous-Integration-and-Continuous-Deployment#Line-Change-and-Commit)
