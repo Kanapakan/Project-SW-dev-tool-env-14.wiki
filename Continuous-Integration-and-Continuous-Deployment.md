@@ -6,6 +6,10 @@
 * Frontend (team-14-frontend)
 * Backend (team-14-backend)
 
+### แก้ไข Task 5
+* [Testing Strategies](https://github.com/pspapleng/Project-SW-dev-tool-env-14/wiki/Testing-Strategies-and-Tools#testing-strategies) แก้ไข Component Test และ End to End Test 
+* [Testing Our Project](https://github.com/pspapleng/Project-SW-dev-tool-env-14/wiki/Testing-Project-and-Result#testing-our-project) แก้ไขคำสั่งรันทั้ง Frontend และ Backend
+
 ### Line Change and Commit
   * สรุป Line Change และ จำนวน Commit ของ Wiki
 
