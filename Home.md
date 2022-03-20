@@ -22,7 +22,7 @@
 - [Task 6](https://github.com/pspapleng/Project-SW-dev-tool-env-14/wiki/Continuous-Integration-and-Continuous-Deployment) Continuous Integration and Continuous Deployment
     - [Design Pipeline for Frontend](https://github.com/pspapleng/Project-SW-dev-tool-env-14/wiki/Design-Pipeline#Frontend)
     - [Design Pipeline for Backend](https://github.com/pspapleng/Project-SW-dev-tool-env-14/wiki/Design-Pipeline#Backend)
-    - [Summary of Line Change and Commit for Wiki and Code]()
+    - [Summary of Line Change and Commit for Wiki and Code](https://github.com/pspapleng/Project-SW-dev-tool-env-14/wiki/Continuous-Integration-and-Continuous-Deployment#Line-Change-and-Commit)
 
 ## Table of Contents
 
