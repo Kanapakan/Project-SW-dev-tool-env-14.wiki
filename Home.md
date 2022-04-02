@@ -13,6 +13,7 @@
 - [Task 5](https://github.com/pspapleng/Project-SW-dev-tool-env-14/wiki/Project-Structure-&-Testing-Strategies) Project Structure & Testing Strategies
 - [Task 6](https://github.com/pspapleng/Project-SW-dev-tool-env-14/wiki/Continuous-Integration-and-Continuous-Deployment) Continuous Integration and Continuous Deployment
 - [Task 7](https://github.com/pspapleng/Project-SW-dev-tool-env-14/wiki/Continuous-Integration-and-Continuous-Deployment-:-Deployment) Continuous Integration and Continuous Deployment : Deployment
+    - [Pipeline](https://github.com/pspapleng/Project-SW-dev-tool-env-14/wiki/Continuous-Integration-and-Continuous-Deployment-:-Deployment#pipeline-in-http128199188218080)
     - [Summary of Auto Build](https://github.com/pspapleng/Project-SW-dev-tool-env-14/wiki/Continuous-Integration-and-Continuous-Deployment-:-Deployment#auto-build-summary)
     - [Docker Image](https://github.com/pspapleng/Project-SW-dev-tool-env-14/wiki/Continuous-Integration-and-Continuous-Deployment-:-Deployment#auto-build-summary)
     - [Summary of Creating Dockerfile]()
