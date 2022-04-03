@@ -14,6 +14,7 @@
     - [Summary of Auto Build](https://github.com/pspapleng/Project-SW-dev-tool-env-14/wiki/Continuous-Integration-and-Continuous-Deployment-:-Deployment#auto-build-summary)
     - [Docker Image](https://github.com/pspapleng/Project-SW-dev-tool-env-14/wiki/Continuous-Integration-and-Continuous-Deployment-:-Deployment#docker-image)
     - [Summary of Creating Dockerfile](https://github.com/pspapleng/Project-SW-dev-tool-env-14/wiki/Summary-of-Creating-Dockerfile-and-Dockerfile-Best-Practices)
+    - [Summary of Docker Best Practices](https://github.com/pspapleng/Project-SW-dev-tool-env-14/wiki/%E0%B8%AA%E0%B8%A3%E0%B8%B8%E0%B8%9B-Best-Practices-for-writing-Dockerfiles)
     - [Summary of Line Change and Commit for Wiki and Code](https://github.com/pspapleng/Project-SW-dev-tool-env-14/wiki/Continuous-Integration-and-Continuous-Deployment-:-Deployment#line-change-and-commit)
 
 ## Contents
