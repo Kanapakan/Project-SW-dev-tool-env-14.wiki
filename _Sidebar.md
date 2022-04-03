@@ -12,9 +12,9 @@
 - [Task 7](https://github.com/pspapleng/Project-SW-dev-tool-env-14/wiki/Continuous-Integration-and-Continuous-Deployment-:-Deployment) Continuous Integration and Continuous Deployment : Deployment
     - [Pipeline](https://github.com/pspapleng/Project-SW-dev-tool-env-14/wiki/Continuous-Integration-and-Continuous-Deployment-:-Deployment#pipeline-in-http128199188218080)
     - [Summary of Auto Build](https://github.com/pspapleng/Project-SW-dev-tool-env-14/wiki/Continuous-Integration-and-Continuous-Deployment-:-Deployment#auto-build-summary)
-    - [Docker Image](https://github.com/pspapleng/Project-SW-dev-tool-env-14/wiki/Continuous-Integration-and-Continuous-Deployment-:-Deployment#auto-build-summary)
-    - [Summary of Creating Dockerfile]()
-    - [Summary of Line Change and Commit for Wiki and Code](https://github.com/pspapleng/Project-SW-dev-tool-env-14/wiki/Continuous-Integration-and-Continuous-Deployment-:-Deployment#auto-build-summary)
+    - [Docker Image](https://github.com/pspapleng/Project-SW-dev-tool-env-14/wiki/Continuous-Integration-and-Continuous-Deployment-:-Deployment#docker-image)
+    - [Summary of Creating Dockerfile](https://github.com/pspapleng/Project-SW-dev-tool-env-14/wiki/Summary-of-Creating-Dockerfile-and-Dockerfile-Best-Practices)
+    - [Summary of Line Change and Commit for Wiki and Code](https://github.com/pspapleng/Project-SW-dev-tool-env-14/wiki/Continuous-Integration-and-Continuous-Deployment-:-Deployment#line-change-and-commit)
 
 ## Contents
 
