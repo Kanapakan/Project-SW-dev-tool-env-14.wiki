@@ -20,9 +20,7 @@
     - [Summary of Docker Best Practices](https://github.com/pspapleng/Project-SW-dev-tool-env-14/wiki/%E0%B8%AA%E0%B8%A3%E0%B8%B8%E0%B8%9B-Best-Practices-for-writing-Dockerfiles)
     - [Summary of Line Change and Commit for Wiki and Code](https://github.com/pspapleng/Project-SW-dev-tool-env-14/wiki/Continuous-Integration-and-Continuous-Deployment-:-Deployment#line-change-and-commit)
 - [Task 8](https://github.com/pspapleng/Project-SW-dev-tool-env-14/wiki/Continuous-Integration-and-Continuous-Deployment-part-:-Working-with-docker-compose) Continuous Integration and Continuous Deployment part : Working with docker compose
-    - [Update Pipeline](https://github.com/pspapleng/Project-SW-dev-tool-env-14/wiki/Continuous-Integration-and-Continuous-Deployment-part-:-Working-with-docker-compose#update-pipeline-in-http128199188218080)
-    - [Summary of Auto Build](https://github.com/pspapleng/Project-SW-dev-tool-env-14/wiki/Continuous-Integration-and-Continuous-Deployment-part-:-Working-with-docker-compose#auto-build-summary)
-    - [Summary of Line Change and Commit for Wiki and Code](https://github.com/pspapleng/Project-SW-dev-tool-env-14/wiki/Continuous-Integration-and-Continuous-Deployment-part-:-Working-with-docker-compose#line-change-and-commit)
+
 ## Table of Contents
 
 - [Project Management Tools](https://github.com/pspapleng/Project-SW-dev-tool-env-14/wiki/Project-Management-Tools)
