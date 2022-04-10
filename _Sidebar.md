@@ -21,7 +21,8 @@
     - [Update Pipeline](https://github.com/pspapleng/Project-SW-dev-tool-env-14/wiki/Continuous-Integration-and-Continuous-Deployment-part-:-Working-with-docker-compose#update-pipeline-in-http128199188218080)
     - [Summary of Auto Build](https://github.com/pspapleng/Project-SW-dev-tool-env-14/wiki/Continuous-Integration-and-Continuous-Deployment-part-:-Working-with-docker-compose#auto-build-summary)
     - [Summary of Line Change and Commit for Wiki and Code](https://github.com/pspapleng/Project-SW-dev-tool-env-14/wiki/Continuous-Integration-and-Continuous-Deployment-part-:-Working-with-docker-compose#line-change-and-commit)
-    - [Docker image versioning and implementation](https://github.com/pspapleng/Project-SW-dev-tool-env-14/wiki/Docker-image-versioning-and-implementation)
+    - [Docker image versioning](https://github.com/pspapleng/Project-SW-dev-tool-env-14/wiki/Docker-image-versioning-and-implementation)
+    - [Implementation](https://github.com/pspapleng/Project-SW-dev-tool-env-14/wiki/Docker-image-versioning-and-implementation#implementation)
 
 ## Contents
 
