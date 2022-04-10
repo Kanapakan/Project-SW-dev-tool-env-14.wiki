@@ -12,7 +12,7 @@
   * [team-14-backend:1.0](https://hub.docker.com/r/psppx/team-14-backend)
 
 ### Docker
- * [สรุปการสร้าง Dockerfile](https://github.com/pspapleng/Project-SW-dev-tool-env-14/wiki/Summary-of-Creating-Dockerfile-and-Dockerfile-Best-Practices)
+ * [สรุปการสร้าง Dockerfile](https://github.com/pspapleng/Project-SW-dev-tool-env-14/wiki/Summary-of-Creating-Dockerfile)
  * [สรุป Best Practices for writing Dockerfiles](https://github.com/pspapleng/Project-SW-dev-tool-env-14/wiki/%E0%B8%AA%E0%B8%A3%E0%B8%B8%E0%B8%9B-Best-Practices-for-writing-Dockerfiles#%E0%B8%AA%E0%B8%A3%E0%B8%B8%E0%B8%9B-best-practices-for-writing-dockerfiles)
  * [สรุป Best practices for writing Dockerfiles ที่นำมาใช้ในทีม](https://github.com/pspapleng/Project-SW-dev-tool-env-14/wiki/%E0%B8%AA%E0%B8%A3%E0%B8%B8%E0%B8%9B-Best-Practices-for-writing-Dockerfiles#%E0%B8%AA%E0%B8%A3%E0%B8%B8%E0%B8%9B-best-practices-for-writing-dockerfiles-%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B8%99%E0%B8%B3%E0%B8%A1%E0%B8%B2%E0%B9%83%E0%B8%8A%E0%B9%89%E0%B9%83%E0%B8%99%E0%B8%97%E0%B8%B5%E0%B8%A1)
 
