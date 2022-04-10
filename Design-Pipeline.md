@@ -500,16 +500,16 @@ pipeline {
 [Jenkinsfile for Backend](https://github.com/pspapleng/Project-SW-dev-tool-env-14/blob/main/back-end/Jenkinsfile)
 
 ```
-def dockerImage
-
 def notifyLINE(status) {
-    def token = "T7Lx3OKg4LUAaxyJ2N0ZFJLBqnDluRBaqOGAWr0m8by"
-    def jobName = env.JOB_NAME
-    def buildNo = env.BUILD_NUMBER
-      
-    def url = 'https://notify-api.line.me/api/notify'
-    def message = "${jobName} Build #${buildNo} ${status} \r\n"
-    sh "curl ${url} -H 'Authorization: Bearer ${token}' -F 'message=${message}'"
+    withCredentials([string(credentialsId: 'line-notify-token-14', variable: 'TOKEN')]) { 
+       def token = TOKEN
+       def jobName = env.JOB_NAME
+       def buildNo = env.BUILD_NUMBER
+       
+       def url = 'https://notify-api.line.me/api/notify'
+       def message = "${jobName} Build #${buildNo} ${status} \r\n"
+       sh "curl ${url} -H 'Authorization: Bearer ${token}' -F 'message=${message}'"
+    }
 }
 
 pipeline {
@@ -520,7 +520,7 @@ pipeline {
     stages {
         stage('Pull code') {
             steps {
-                git branch: 'main', url: 'https://github.com/pspapleng/Project-SW-dev-tool-env-14.git'
+                checkout scm
             }
         }
         stage('Download dependency') {
@@ -540,6 +540,15 @@ pipeline {
                         keepAll: true,
                         reportDir: './coverage/lcov-report',
                         reportFiles: 'index.html',
+                        reportName: 'Unit Test Coverage Report'
+                    ]
+
+                    publishHTML target: [
+                        allowMissing: false,
+                        alwaysLinkToLastBuild: false,
+                        keepAll: true,
+                        reportDir: "./coverage",
+                        reportFiles: "report.html",
                         reportName: 'Unit Test Report'
                     ]
                 }
@@ -555,6 +564,15 @@ pipeline {
                         keepAll: true,
                         reportDir: './coverage/lcov-report',
                         reportFiles: 'index.html',
+                        reportName: 'Component Test Coverage Report'
+                    ]
+
+                    publishHTML target: [
+                        allowMissing: false,
+                        alwaysLinkToLastBuild: false,
+                        keepAll: true,
+                        reportDir: "./coverage",
+                        reportFiles: "report.html",
                         reportName: 'Component Test Report'
                     ]
                 }
@@ -610,6 +628,14 @@ pipeline {
                         keepAll: true,
                         reportDir: './coverage/lcov-report',
                         reportFiles: 'index.html',
+                        reportName: 'E2E Test Coverage Report'
+                    ]
+                     publishHTML target: [
+                        allowMissing: false,
+                        alwaysLinkToLastBuild: false,
+                        keepAll: true,
+                        reportDir: "./coverage",
+                        reportFiles: "report.html",
                         reportName: 'E2E Test Report'
                     ]
                 }
