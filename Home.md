@@ -26,6 +26,15 @@
     - [Summary of Line Change and Commit for Wiki and Code](https://github.com/pspapleng/Project-SW-dev-tool-env-14/wiki/Continuous-Integration-and-Continuous-Deployment-part-:-Working-with-docker-compose#line-change-and-commit)
     - [Docker image versioning](https://github.com/pspapleng/Project-SW-dev-tool-env-14/wiki/Docker-image-versioning-and-implementation)
     - [Implementation](https://github.com/pspapleng/Project-SW-dev-tool-env-14/wiki/Docker-image-versioning-and-implementation#implementation)
+- [Task 9](https://github.com/pspapleng/Project-SW-dev-tool-env-14/wiki/Continuous-Integration-and-Continuous-Deployment-part-:-Working-with-docker-compose) Working with containerization Docker and Kubernetes part : Working with containerization Docker
+    - [Update Pipeline](https://github.com/pspapleng/Project-SW-dev-tool-env-14/wiki/Working-with-containerization-Docker#update-pipeline-in-http128199188218080)
+    - [New feature]()
+    - [สรุปสิ่งที่เพิ่มเข้ามา]()
+    - [Summary of Top 10 :: Docker security จาก OWASP](https://github.com/pspapleng/Project-SW-dev-tool-env-14/wiki/Top-10-Docker-security)
+    - [summary of The Twelve-Factor App](https://github.com/pspapleng/Project-SW-dev-tool-env-14/wiki/Summary-of-The-Twelve-Factor-App)
+    - [Summary of The Twelve-Factor App with Docker]()
+    - [Summary of Auto Build](https://github.com/pspapleng/Project-SW-dev-tool-env-14/wiki/Working-with-containerization-Docker#auto-build-summary)
+    - [Summary of Line Change and Commit for Wiki and Code](https://github.com/pspapleng/Project-SW-dev-tool-env-14/wiki/Working-with-containerization-Docker#line-change-and-commit)
 
 ## Table of Contents
 
