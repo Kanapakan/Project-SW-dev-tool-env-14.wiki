@@ -8,10 +8,11 @@
 * [Flow Search Service Center](https://github.com/pspapleng/Project-SW-dev-tool-env-14/wiki/Flow-Search-Service-Center)
 * [Testing Strategies and Tools Flow Search Service Center](https://github.com/pspapleng/Project-SW-dev-tool-env-14/wiki/Testing-Strategies-and-Tools-Flow-Search-Service-Center)
 
+### Deploy ไปยังเครื่อง Server ที่กำหนดให้
 * Frontend http://159.65.12.177:1414/
 * Backend http://159.223.45.216:4141/
 
-* ก่อนเพิ่ม Feature
+### ก่อนเพิ่ม Feature
 
 | No. | Name       | Line Change (%) | No. of Commit (%) |
 | --- | ---------- | --------------- | ----------------- |
@@ -22,7 +23,7 @@
 | 5   | it62070041 | lines changed: 45574 (23%) | commits: 12 (6%) |
 | 6   | pspapleng  | lines changed: 47444 (24%)  | commits: 74 (35%) |
 
-* หลังเพิ่ม Feature
+### หลังเพิ่ม Feature
 
 | No. | Name       | Line Change (%) | No. of Commit (%) |
 | --- | ---------- | --------------- | ----------------- |
