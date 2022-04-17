@@ -25,8 +25,7 @@
     - [Implementation](https://github.com/pspapleng/Project-SW-dev-tool-env-14/wiki/Docker-image-versioning-and-implementation#implementation)
 - [Task 9](https://github.com/pspapleng/Project-SW-dev-tool-env-14/wiki/Working-with-containerization-Docker) Working with containerization Docker and Kubernetes part : Working with containerization Docker
     - [Update Pipeline](https://github.com/pspapleng/Project-SW-dev-tool-env-14/wiki/Working-with-containerization-Docker#update-pipeline-in-http128199188218080)
-    - [New feature]()
-    - [สรุปสิ่งที่เพิ่มเข้ามา]()
+    - [New feature](https://github.com/pspapleng/Project-SW-dev-tool-env-14/wiki/Working-with-containerization-Docker#new-feature--search-service-center)
     - [Summary of Top 10 :: Docker security จาก OWASP](https://github.com/pspapleng/Project-SW-dev-tool-env-14/wiki/Top-10-Docker-security)
     - [summary of The Twelve-Factor App](https://github.com/pspapleng/Project-SW-dev-tool-env-14/wiki/Summary-of-The-Twelve-Factor-App)
     - [Summary of The Twelve-Factor App with Docker](https://github.com/pspapleng/Project-SW-dev-tool-env-14/wiki/Summary-of-The-Twelve-Factor-App-with-Docker)
