@@ -8,6 +8,9 @@
 * [Flow Search Service Center](https://github.com/pspapleng/Project-SW-dev-tool-env-14/wiki/Flow-Search-Service-Center)
 * [Testing Strategies and Tools Flow Search Service Center](https://github.com/pspapleng/Project-SW-dev-tool-env-14/wiki/Testing-Strategies-and-Tools-Flow-Search-Service-Center)
 
+* Frontend http://159.65.12.177:1414/
+* Backend http://159.223.45.216:4141/
+
 * ก่อนเพิ่ม Feature
 
 | No. | Name       | Line Change (%) | No. of Commit (%) |
