@@ -2,8 +2,9 @@
 * [Frontend](http://128.199.188.21:8080/job/team-14-frontend/) (team-14-frontend)
 * [Backend](http://128.199.188.21:8080/job/team-14-backend/) (team-14-backend)
 
-### New Feature = Search Service Center
+### New Feature
 
+* [Search Service Center](https://moodment.ourweus.space/Servicecenter)
 * [Flow Search Service Center](https://github.com/pspapleng/Project-SW-dev-tool-env-14/wiki/Flow-Search-Service-Center)
 * [Testing Strategies and Tools Flow Search Service Center](https://github.com/pspapleng/Project-SW-dev-tool-env-14/wiki/Testing-Strategies-and-Tools-Flow-Search-Service-Center)
 
